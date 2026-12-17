@@ -1,0 +1,9 @@
+﻿node_modules/
+artifacts/
+cache/
+coverage/
+dist/
+.env
+client/public/deployment.json
+*.log
+client/public/CompliantPropertyShare.json
